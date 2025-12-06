@@ -1,0 +1,1 @@
+# Imzolash-algoritmi-va-dasturiy-taminot
