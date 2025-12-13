@@ -2,12 +2,12 @@
 ```mermaid
 flowchart TD
     A[Start] --> B[keygen.py ishga tushadi]
-    B --> C[RSA 2048 bit private/public key yaratish]
-    C --> D[private.pem va public.pem fayllarga saqlash]
+    B --> C[RSA 2048 bit key yaratish]
+    C --> D[private.pem va public.pem saqlash]
 
     D --> E[signer.py ishga tushadi]
     E --> F[private.pem ni o'qish]
-    F --> G[Xabarni imzolash (RSA-PSS + SHA256)]
+    F --> G[Xabarni imzolash RSA_SHA256]
     G --> H[Imzoni Base64 ko'rinishda chiqarish]
 
     H --> I[verifier.py ishga tushadi]
@@ -18,6 +18,6 @@ flowchart TD
     M -- Ha --> N[✔ Imzo to'g'ri]
     M -- Yo'q --> O[❌ Imzo noto'g'ri]
     N --> P[End]
-    O --> P[End]
+    O --> P
 
 ```
